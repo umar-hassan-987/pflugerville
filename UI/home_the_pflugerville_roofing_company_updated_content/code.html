@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Pflugerville Roofing Company | High-Authority Roofing Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .shimmer {
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0) 100%);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#331100",
+                        "outline-variant": "#c0c7d1",
+                        "inverse-surface": "#2f3131",
+                        "surface-variant": "#e2e2e2",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary": "#494848",
+                        "primary-container": "#00659d",
+                        "trust-blue-dark": "#004B75",
+                        "safety-orange-muted": "#E06B1F",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#773200",
+                        "surface-dim": "#dadada",
+                        "on-secondary": "#ffffff",
+                        "surface-white": "#FFFFFF",
+                        "secondary-container": "#fd7b25",
+                        "secondary-fixed": "#ffdbca",
+                        "surface-bright": "#f9f9f9",
+                        "primary": "#004c78",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#717881",
+                        "on-surface-variant": "#40474f",
+                        "on-secondary-container": "#5f2600",
+                        "surface-container-low": "#f3f3f3",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-primary-container": "#c0dfff",
+                        "secondary": "#9d4400",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-tint": "#00639a",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#96ccff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "text-onyx": "#1A1A1A",
+                        "on-background": "#1a1c1c",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "background": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#ffb68f",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "primary-fixed-dim": "#96ccff",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#dddbdb",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-fixed": "#001d32",
+                        "on-primary-fixed-variant": "#004a75",
+                        "tertiary-container": "#616060",
+                        "primary-fixed": "#cee5ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "container-max-width": "1280px",
+                        "gutter": "24px",
+                        "base-unit": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Rubik"],
+                        "label-md": ["Rubik"],
+                        "body-lg": ["Rubik"],
+                        "body-md": ["Rubik"],
+                        "display-lg-mobile": ["Rubik"],
+                        "label-sm": ["Rubik"],
+                        "headline-sm": ["Rubik"],
+                        "display-lg": ["Rubik"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 shadow-sm bg-surface-white dark:bg-inverse-surface h-20 flex items-center">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max-width mx-auto">
+<a class="text-headline-sm font-headline-sm font-bold text-primary dark:text-inverse-primary tracking-tight" href="#">The Pflugerville Roofing Company</a>
+<div class="hidden md:flex items-center gap-base-unit">
+<a class="px-4 py-2 text-label-md font-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">Home</a>
+<a class="px-4 py-2 text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low transition-colors duration-200" href="#">About</a>
+<a class="px-4 py-2 text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low transition-colors duration-200" href="#">Services</a>
+<a class="px-4 py-2 text-label-md font-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-primary text-surface-white px-6 py-2.5 rounded-lg font-label-md hover:bg-trust-blue-dark active:opacity-80 transition-all duration-200">
+            Call Now
+        </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-20 overflow-hidden min-h-[921px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.4]" data-alt="A wide-angle, cinematic view of a newly installed asphalt shingle roof on a contemporary Texas home during the golden hour." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlCccoEhycTfyyHCPdX6vY-XObmZORwu5vAANsFVIYjmJdT__sgI5MBx7BXJrquw-ObHfwaCTZ34gu4ja2arsICZaLAIdPzezRgzlgTCzrSEFWRs4K4gTpJU5WVG5qOgYQt_Q9u6LWpQIre_tqshct0h8JWzbIpom-4lCmge12TiFHR7UJn432HAiTalZuooCi9f-U9Pwgh5rd_SCv1Rvatvzjxg1H_P8yfgh6Viq4AuBktwTRxa4LztFilOQNxEuWTUYP0iLTUU0a"/>
+</div>
+<div class="relative z-10 max-w-container-max-width mx-auto px-margin-desktop w-full text-surface-white">
+<div class="max-w-2xl">
+<span class="inline-block px-3 py-1 mb-6 bg-secondary text-surface-white font-label-sm uppercase tracking-widest rounded-sm">Pflugerville's Premier Roofers</span>
+<h1 class="font-display-lg text-display-lg mb-6 leading-[1.1]">Built to Last. Crafted for Protection.</h1>
+<p class="text-body-lg mb-10 text-surface-variant">The leading authority in Central Texas roofing, offering uncompromising structural integrity and professional accountability for homeowners and commercial managers.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary text-surface-white px-8 py-4 rounded-lg font-label-md text-center hover:bg-on-secondary-fixed-variant transition-colors shadow-lg" href="#quote">Free Roof Inspection</a>
+<a class="border-2 border-surface-white text-surface-white px-8 py-4 rounded-lg font-label-md text-center hover:bg-white/10 transition-colors flex items-center justify-center gap-2" href="tel:5128206505">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+                    (512) 820-6505
+                </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Yelp Recommendation Section -->
+<section class="py-12 bg-surface-container-lowest border-b border-outline-variant/20">
+<div class="max-w-container-max-width mx-auto px-margin-desktop text-center">
+<div class="flex flex-col items-center gap-4 mb-6">
+<div class="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-md border border-surface-variant">
+<span class="material-symbols-outlined text-[#FF1A1A]" data-icon="verified">verified</span>
+<span class="font-bold text-primary tracking-tight text-label-md md:text-body-md uppercase">The Pflugerville Roofing Company is recommended on Yelp!</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined fill-1" data-icon="star">star</span>
+<span class="material-symbols-outlined fill-1" data-icon="star">star</span>
+<span class="material-symbols-outlined fill-1" data-icon="star">star</span>
+<span class="material-symbols-outlined fill-1" data-icon="star">star</span>
+<span class="material-symbols-outlined fill-1" data-icon="star">star</span>
+<span class="ml-2 font-bold text-on-surface">Over 1406 Reviews</span>
+</div>
+</div>
+<p class="text-body-lg text-on-surface-variant max-w-4xl mx-auto">
+            As the premier Central Texas contractor, we have earned our reputation through unwavering quality and community trust. Whether it's a minor repair or a full installation, our Yelp-recommended service ensures your home is in the best hands.
+        </p>
+</div>
+</section>
+<!-- Credentials Bar -->
+<div class="bg-surface-container-high py-8 border-y border-outline-variant/30">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-wrap justify-between items-center gap-8 opacity-70">
+<div class="flex items-center gap-2"><span class="font-headline-sm font-bold text-primary">#1</span> <span class="text-label-md">Fastest Growing Roofing Company</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span> <span class="text-label-md uppercase tracking-wider">Licensed &amp; Insured</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary" data-icon="verified">verified</span> <span class="text-label-md uppercase tracking-wider">A+ Rated Service</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary" data-icon="group">group</span> <span class="text-label-md uppercase tracking-wider">Local Experts</span></div>
+</div>
+</div>
+</div>
+<!-- Our Roofing Services -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Our Roofing Services</h2>
+<div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+<p class="text-body-md text-on-surface-variant">We provide specialized solutions designed to withstand the unique weather patterns of Central Texas, ensuring long-term durability for every structure we touch.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Inspection -->
+<div class="bg-surface-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant hover:shadow-[0px_8px_30px_rgba(0,0,0,0.12)] transition-all group">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional roofing inspector examing a roof." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxOdFYx99w1KmsXVGFWy_DPMZDgODT9TN4i3-NAJGPezn3g2ohiRIJWtMVHaBUoL7CI58SwkjpljPEVQq37gqjm7J9KL7M2lY5X-xJTTwcyJnkTjCvdPb3cBlOyfDT5VjfXy0h5yskPvK1ehPnKwITIZy2Tm7ICZJNZbDqMhBh_XKxJY5EQbfc1VsgJUC9smh9fCc8SvdbAyrlbXYKY4sLn6sO7CReOVeP9ZTKch8aRJx0DV9_P6FY2912zKeO9XN9icoxlDyPzZBb"/>
+</div>
+<div class="p-6">
+<div class="text-secondary mb-3"><span class="material-symbols-outlined" data-icon="fact_check">fact_check</span></div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Roof Inspection</h3>
+<p class="text-label-md text-on-surface-variant mb-4">A thorough and precise assessment of your roof's current state. Our experts use advanced diagnostics to find every weakness before it becomes a costly repair.</p>
+</div>
+</div>
+<!-- Installation -->
+<div class="bg-surface-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant hover:shadow-[0px_8px_30px_rgba(0,0,0,0.12)] transition-all group">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Roof installation in progress." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxbKKP8pZmYXcfHlvtP1PXbbMHC7Rnpt_W6-pwO8f2bCH6GtLwOZx-cDeEXBO2Ndwd2UXeT9YZYTDLmevw0Sq_hvuzLRPGcebNYSDHFkxmJpbhTIUUSLcRoHmLNFsNH3ZPF0Zv5uzBg9PZnj6mYfZUsh0KrnoSxJ3wxCZ7nCmSoxUFGPFSsXNopNeW-q43OGUJRGKyD3n6SQUGXJdEJ4TyyZzhqP5R6SMYb1BsL_mp4ZkqnF5HmnZtyAyo8axQaG0lzKqwRjiWEgrF"/>
+</div>
+<div class="p-6">
+<div class="text-secondary mb-3"><span class="material-symbols-outlined" data-icon="construction">construction</span></div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Roof Installation</h3>
+<p class="text-label-md text-on-surface-variant mb-4">The art of installing a roof with perfection. We utilize top-tier materials and rigorous engineering standards to ensure your new roof lasts for decades.</p>
+</div>
+</div>
+<!-- Repair -->
+<div class="bg-surface-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant hover:shadow-[0px_8px_30px_rgba(0,0,0,0.12)] transition-all group">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Roofing repair specialist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcu8E_70v25W_SM1-ryB8oTELBFcqa-WQpTM08dAdT-I8m4DB3c-SZSTOJs2j61hEqh5wQpvWdFHu35ANTRkLlAqyoGfKEOR4WLwoEC5X3PCHP7W_zEWzGA7QiQb811RrVXope9NPg3XBHwTwvzC8kxrIeTpippT9jJGvSUfcscAiMK_Xz3dhNyqThnViw8E8rgGFlSRN4vv3wTrbbhbB9qlisvgLKwXZezIoj_mbqiZ63eQ092vqmIkMTnxyiMPju39nIEOY0CQk1"/>
+</div>
+<div class="p-6">
+<div class="text-secondary mb-3"><span class="material-symbols-outlined" data-icon="build">build</span></div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Roof Repair</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Comprehensive restoration for storm damage or aging structures. We don't just patch; we reinforce your roof to restore its original structural integrity.</p>
+</div>
+</div>
+<!-- Water Damage -->
+<div class="bg-surface-white rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant hover:shadow-[0px_8px_30px_rgba(0,0,0,0.12)] transition-all group">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Water damage restoration scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7hUde03xZUfYxSZ5olw9wwrin9Ot2GSHnWqzCku2zQVMZPn8Vl7vVRN_hySnsFCvpK9aQBxUkccgF3UNXZ73ek72agBjjLFpHRT-KqJH7Fk4fD68NxobzQcTX0s52l1dvwUnd9mO6QHQdMLVntggppBWmUIc6Af8aWOnOryVKs2Mj20FwX18d88Mo5BIO_SuSZ1AQAQUQSRUNPH-nFZIXTJHzzoBybu0zr1GdjdCEtvNrkpcWQzN06GwbFdwDzzQq-Hfwn8Q-feyI"/>
+</div>
+<div class="p-6">
+<div class="text-secondary mb-3"><span class="material-symbols-outlined" data-icon="water_damage">water_damage</span></div>
+<h3 class="font-headline-sm text-headline-sm mb-3">Water Damage</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Emergency moisture mitigation and restoration to protect your interior from catastrophic failures.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Team Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Our Knowledgeable Team</h2>
+<p class="text-body-lg text-on-surface-variant mb-6">
+                    Our team of experienced roofers and technicians are knowledgeable in every facet of water damage and roof repairs. We pride ourselves on having the skills and expertise required to complete every job to the highest of standards.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="p-6 bg-surface-white rounded-lg border border-surface-variant">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" data-icon="engineering">engineering</span>
+<h4 class="font-bold mb-2">Technical Mastery</h4>
+<p class="text-label-md text-on-surface-variant">Ongoing training in the latest roofing technologies and Texas building codes.</p>
+</div>
+<div class="p-6 bg-surface-white rounded-lg border border-surface-variant">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" data-icon="health_and_safety">health_and_safety</span>
+<h4 class="font-bold mb-2">Safety First</h4>
+<p class="text-label-md text-on-surface-variant">Rigorous safety protocols for every job site, protecting both our crew and your home.</p>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2">
+<div class="rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-auto object-cover" data-alt="A team of roofing professionals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxbKKP8pZmYXcfHlvtP1PXbbMHC7Rnpt_W6-pwO8f2bCH6GtLwOZx-cDeEXBO2Ndwd2UXeT9YZYTDLmevw0Sq_hvuzLRPGcebNYSDHFkxmJpbhTIUUSLcRoHmLNFsNH3ZPF0Zv5uzBg9PZnj6mYfZUsh0KrnoSxJ3wxCZ7nCmSoxUFGPFSsXNopNeW-q43OGUJRGKyD3n6SQUGXJdEJ4TyyZzhqP5R6SMYb1BsL_mp4ZkqnF5HmnZtyAyo8axQaG0lzKqwRjiWEgrF"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Process Section -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary">Precision Recovery Process</h2>
+<div class="w-20 h-1 bg-secondary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="bg-surface-container-low p-10 rounded-xl">
+<div class="w-16 h-16 bg-primary text-surface-white rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="dry">dry</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Process For Roof Repair</h3>
+<p class="text-body-md text-on-surface-variant mb-6">
+                    Our drying and equipment phase is essential to ensure that your home is safe and structural integrity is maintained. We use professional-grade moisture detection and evaporation tools to ensure every layer is perfectly dry before restoration begins.
+                </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>Industrial Dehumidification</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>High-Speed Air Movers</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>Sub-Floor Drying Specialists</span></li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-10 rounded-xl">
+<div class="w-16 h-16 bg-primary text-surface-white rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Cleaning After Repair</h3>
+<p class="text-body-md text-on-surface-variant mb-6">
+                    Safety doesn't end with the repair. Our remediation phase includes professional cleaning and mold remediation to remove any spores that may have developed. We employ HEPA air scrubbing to ensure the air you breathe is clean and safe.
+                </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>Advanced HEPA Air Scrubbing</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>Certified Mold Remediation</span></li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary" data-icon="check">check</span> <span>EPA-Approved Sanitization</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Work Section -->
+<section class="py-24 bg-trust-blue-dark text-surface-white relative">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2 relative order-2 lg:order-1">
+<img class="rounded-xl shadow-2xl border-4 border-surface-white/10" data-alt="High quality roofing work." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAufbBvv_yTZKRqO95_3EiifB7_5YPDwy5OFOS3x3jd8cGg2zaWMdXZCkBCMWSZmUKSSho4g2gCy_zSZmHx8oTsfQKcwEYFNdgFcPvWioryWxz4clC-YwW2DFtloWCXseR8BDwH2WVtELpIpAEvh3hKwiM4creSWwvuXoe6v-vkSe4f16F3S1q0NVdmxKzxOyhO7TqT0WKHg7RqSrz_NPB_ux2Klh5wXllFVEQW3WZzo99dB7jN6JoHfVh9Nnd7YuZza_L7ic84MS2z"/>
+<div class="absolute -bottom-6 -right-6 bg-secondary p-6 rounded-lg shadow-xl">
+<p class="text-label-sm uppercase tracking-widest font-bold">Fastest-Growing</p>
+<p class="text-headline-sm font-bold">TOP 50</p>
+<p class="text-label-sm">Texas Companies</p>
+</div>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<h2 class="font-headline-md text-headline-md mb-6">Aesthetics &amp; Durability</h2>
+<p class="text-body-lg text-primary-fixed mb-8">
+                    Your home is one of the most significant assets that you will ever purchase, so it is necessary to ensure that it remains in its best possible condition for as long as possible. A huge part of this is ensuring that you have a roof that is sturdy and safe. At The Pflugerville Roofing Company, we combine blueprint precision with aesthetic excellence.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<div class="flex-1 p-6 border border-white/20 rounded-lg bg-white/5">
+<p class="text-secondary-fixed text-headline-sm font-bold mb-1">Blueprint Precision</p>
+<p class="text-label-md">Professional attention to every structural detail.</p>
+</div>
+<div class="flex-1 p-6 border border-white/20 rounded-lg bg-white/5">
+<p class="text-secondary-fixed text-headline-sm font-bold mb-1">Visual Excellence</p>
+<p class="text-label-md">Enhancing your home's curb appeal and value.</p>
+</div>
+</div>
+<div class="mt-12 p-8 bg-surface-white rounded-xl text-on-surface">
+<h4 class="font-bold mb-2">Speak to a Professional Now</h4>
+<p class="text-on-surface-variant mb-6">Get your expert assessment from the highest-rated roofing professionals in Pflugerville.</p>
+<a class="inline-flex items-center gap-3 bg-secondary text-surface-white px-8 py-4 rounded-lg font-bold hover:bg-on-secondary-fixed-variant transition-colors" href="tel:5128206505">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+                        (512) 820-6505
+                    </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Capture Section -->
+<section class="py-24 bg-surface" id="quote">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row gap-16">
+<div class="lg:w-1/2">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 leading-tight text-primary">Secure Your Foundation Today</h2>
+<p class="text-body-lg text-on-surface-variant mb-12">Don't wait for a minor leak to become a structural failure. Join our thousands of satisfied customers in Pflugerville.</p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="check_circle">check_circle</span>
+<span class="text-body-lg">Instant response for emergency repairs</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="check_circle">check_circle</span>
+<span class="text-body-lg">Documentation provided for insurance claims</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-2xl" data-icon="check_circle">check_circle</span>
+<span class="text-body-lg">Direct access to master roofing specialists</span>
+</li>
+</ul>
+</div>
+<div class="lg:w-1/2">
+<div class="bg-surface-white p-8 md:p-12 rounded-xl shadow-2xl border border-surface-variant">
+<h3 class="font-headline-md text-headline-md text-primary mb-8">Get a Detailed Quote</h3>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="col-span-1">
+<label class="block text-label-md text-on-surface-variant mb-2 font-semibold">Full Name</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="block text-label-md text-on-surface-variant mb-2 font-semibold">Phone Number</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="(512) 000-0000" type="tel"/>
+</div>
+<div class="col-span-2">
+<label class="block text-label-md text-on-surface-variant mb-2 font-semibold">Address</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:outline-none transition-all" placeholder="Street, City, ZIP" type="text"/>
+</div>
+<div class="col-span-2">
+<label class="block text-label-md text-on-surface-variant mb-2 font-semibold">Service Needed</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-lg p-3 focus:ring-2 focus:ring-primary focus:outline-none transition-all">
+<option>Full Roof Inspection</option>
+<option>New Roof Installation</option>
+<option>Storm Damage Repair</option>
+<option>Emergency Tarping</option>
+</select>
+</div>
+<div class="col-span-2 pt-4">
+<button class="w-full bg-secondary text-surface-white font-headline-sm py-4 rounded-lg hover:bg-on-secondary-fixed-variant transition-all shadow-md active:scale-[0.98]" type="submit">
+                                Request Inspection Now
+                            </button>
+<p class="text-center text-label-sm text-on-surface-variant mt-4">We respect your privacy. No spam, only solutions.</p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="py-24 bg-surface-white">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Our Austin HQ</h2>
+<p class="text-body-md text-on-surface-variant">Centrally located to serve the entire Austin metroplex with rapid response times.</p>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container p-4 rounded-lg">
+<p class="text-label-sm text-on-surface-variant uppercase">Emergency Dispatch</p>
+<p class="text-headline-sm text-primary font-bold">24/7 Available</p>
+</div>
+</div>
+</div>
+<div class="h-[450px] w-full rounded-xl overflow-hidden shadow-inner border border-surface-variant relative grayscale hover:grayscale-0 transition-all duration-700">
+<img class="w-full h-full object-cover" data-location="Austin, Texas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpsrPmyP7nRuhdrwaWe22LvG0y3QsLB1i09HLga9Bxo-6n3YF_Ua9h3CNSD1yAV29objkIhEVsGuNHYDikptCR6968dGvQTBrKHGMBL9nEHzMLfQJePrax_4GZlqlzmvMhOylCezQzVMdBmMQ_SbhD3dYfsOVNhYYJ3LJ-oUlTfbaTr4ER6LoQX3kfxaKaDQXxNFXuCHLV9kF0vOqXa7sO8CmrJA8258BKhDSXW27tpQuET-rR5L2nGzZ6Vd4LJx21LipyNIuFe9a0"/>
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="w-12 h-12 bg-secondary rounded-full animate-ping absolute inset-0 opacity-40"></div>
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center relative z-10 shadow-lg">
+<span class="material-symbols-outlined text-surface-white" data-icon="location_on">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface-white pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter w-full px-margin-desktop max-w-container-max-width mx-auto mb-16">
+<div class="col-span-1 md:col-span-1">
+<a class="text-headline-sm font-headline-sm font-bold text-surface-white mb-6 block" href="#">The Pflugerville Roofing Company</a>
+<p class="text-surface-variant text-body-md mb-8">Expertise, durability, and unwavering reliability for all your roofing needs in Central Texas.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant/30 flex items-center justify-center hover:bg-surface-white/10 transition-all" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="share">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Services</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Inspection</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Repair</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Installation</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Water Damage</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Service Areas</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Austin</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all font-bold text-secondary-fixed" href="#">Pflugerville</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Round Rock</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Cedar Park</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Hutto</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Contact</h4>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-surface-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="phone">phone</span>
+                    (512) 820-6505
+                </li>
+<li class="flex items-center gap-3 text-surface-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="emergency">emergency</span>
+                    Emergency Services 24/7
+                </li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-surface-variant hover:text-surface-white hover:underline transition-all" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-surface-variant/10 pt-8 w-full px-margin-desktop max-w-container-max-width mx-auto">
+<p class="text-label-sm font-label-sm text-surface-variant text-center md:text-left">
+            © 2024 The Pflugerville Roofing Company. All Rights Reserved.
+        </p>
+</div>
+</footer>
+<!-- FAB for Emergency -->
+<div class="fixed bottom-8 right-8 z-50">
+<a class="bg-secondary text-surface-white w-16 h-16 rounded-full flex items-center justify-center shadow-[0px_8px_30px_rgba(0,0,0,0.12)] hover:scale-110 active:scale-95 transition-all group overflow-hidden" href="tel:5128206505">
+<div class="shimmer absolute inset-0 pointer-events-none opacity-50"></div>
+<span class="material-symbols-outlined text-3xl" data-icon="emergency">emergency</span>
+<span class="absolute right-full mr-4 bg-primary text-surface-white px-4 py-2 rounded-lg text-label-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none shadow-lg">Emergency Repair</span>
+</a>
+</div>
+<script>
+    // Micro-interaction for smooth reveal on scroll
+    document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        // Apply to major sections for high-end feel
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    });
+</script>
+</body></html>

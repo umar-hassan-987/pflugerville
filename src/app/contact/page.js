@@ -1,7 +1,73 @@
+"use client";
+
+import { useState } from "react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import emailjs from "@emailjs/browser";
 
 export default function ContactPage() {
+  const [formData, setFormData] = useState({
+    name: "",
+    phone: "",
+    email: "",
+    address: "",
+    service: "Emergency Leak Repair",
+    message: "",
+  });
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
+
+  const handleChange = (e) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError("");
+    try {
+      const serviceId = (process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "").trim();
+      const templateId = (process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "").trim();
+      const publicKey = (process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "").trim();
+
+      if (!serviceId || !templateId || !publicKey) {
+        throw new Error("EmailJS configuration is missing in environment variables.");
+      }
+
+      const templateParams = {
+        site_name: "Pflugerville Roofing",
+        to_email: (process.env.NEXT_PUBLIC_EMAILJS_TO_EMAIL || "").trim() || "thelakewayroofingcompany@gmail.com",
+        from_name: formData.name,
+        from_email: formData.email,
+        phone: formData.phone,
+        service: formData.service,
+        address_or_website: formData.address,
+        message: formData.message || "No additional details provided.",
+      };
+
+      await emailjs.send(serviceId, templateId, templateParams, publicKey);
+
+      setSubmitted(true);
+      setFormData({
+        name: "",
+        phone: "",
+        email: "",
+        address: "",
+        service: "Emergency Leak Repair",
+        message: "",
+      });
+      setTimeout(() => {
+        setSubmitted(false);
+      }, 5000);
+    } catch (err) {
+      console.error("EmailJS Error:", err);
+      setError(err.message || "Failed to submit form. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   return (
     <div className="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
       <Navbar />
@@ -95,31 +161,68 @@ export default function ContactPage() {
                   <p className="text-body-md text-on-surface-variant">Fill out the form below and an expert will reach out within 60 minutes to schedule your professional assessment.</p>
                 </div>
                 
-                <form className="space-y-6">
+                <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="space-y-1">
                       <label className="font-label-md text-label-md text-on-surface-variant">Full Name</label>
-                      <input className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="John Doe" type="text" />
+                      <input 
+                        name="name"
+                        value={formData.name}
+                        onChange={handleChange}
+                        required
+                        className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" 
+                        placeholder="John Doe" 
+                        type="text" 
+                      />
                     </div>
                     <div className="space-y-1">
                       <label className="font-label-md text-label-md text-on-surface-variant">Phone Number</label>
-                      <input className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="(512) 000-0000" type="tel" />
+                      <input 
+                        name="phone"
+                        value={formData.phone}
+                        onChange={handleChange}
+                        required
+                        className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" 
+                        placeholder="(512) 000-0000" 
+                        type="tel" 
+                      />
                     </div>
                   </div>
                   
                   <div className="space-y-1">
                     <label className="font-label-md text-label-md text-on-surface-variant">Email Address</label>
-                    <input className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="john@example.com" type="email" />
+                    <input 
+                      name="email"
+                      value={formData.email}
+                      onChange={handleChange}
+                      required
+                      className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" 
+                      placeholder="john@example.com" 
+                      type="email" 
+                    />
                   </div>
                   
                   <div className="space-y-1">
                     <label className="font-label-md text-label-md text-on-surface-variant">Project Address</label>
-                    <input className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="123 Street Name, City, TX" type="text" />
+                    <input 
+                      name="address"
+                      value={formData.address}
+                      onChange={handleChange}
+                      required
+                      className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" 
+                      placeholder="123 Street Name, City, TX" 
+                      type="text" 
+                    />
                   </div>
                   
                   <div className="space-y-1">
                     <label className="font-label-md text-label-md text-on-surface-variant">Service Type</label>
-                    <select className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+                    <select 
+                      name="service"
+                      value={formData.service}
+                      onChange={handleChange}
+                      className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all"
+                    >
                       <option>Emergency Leak Repair</option>
                       <option>Standard Inspection</option>
                       <option>Storm Damage Assessment</option>
@@ -129,13 +232,35 @@ export default function ContactPage() {
                   
                   <div className="space-y-1">
                     <label className="font-label-md text-label-md text-on-surface-variant">Additional Details</label>
-                    <textarea className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="Briefly describe the issue..." rows="4"></textarea>
+                    <textarea 
+                      name="message"
+                      value={formData.message}
+                      onChange={handleChange}
+                      className="w-full bg-surface-white border border-outline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary transition-all" 
+                      placeholder="Briefly describe the issue..." 
+                      rows="4"
+                    ></textarea>
                   </div>
                   
-                  <button className="w-full bg-secondary text-surface-white py-4 rounded-lg font-bold text-lg hover:opacity-95 shadow-lg active:scale-[0.98] transition-all" type="submit">
-                    Get Your Free Quote Now
+                  <button 
+                    disabled={submitting}
+                    className="w-full bg-secondary text-surface-white py-4 rounded-lg font-bold text-lg hover:opacity-95 shadow-lg active:scale-[0.98] transition-all disabled:opacity-50 disabled:cursor-not-allowed" 
+                    type="submit"
+                  >
+                    {submitting ? "Sending..." : "Get Your Free Quote Now"}
                   </button>
                   
+                  {submitted && (
+                    <div className="mt-4 text-center font-bold text-green-600 bg-green-50 py-3 rounded-lg border border-green-200">
+                      Thank you! Your free roof inspection request has been sent successfully.
+                    </div>
+                  )}
+                  {error && (
+                    <div className="mt-4 text-center font-bold text-red-600 bg-red-50 py-3 rounded-lg border border-red-200">
+                      {error}
+                    </div>
+                  )}
+
                   <p className="text-center text-label-sm text-outline-variant font-label-sm mt-4">
                     <span className="material-symbols-outlined align-middle mr-1 text-sm">verified_user</span>
                     Your information is secure and never shared with third parties.
